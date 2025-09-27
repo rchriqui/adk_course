@@ -197,3 +197,6 @@ Cargo.lock
 config/secrets.yml
 uploads/
 storage/
+
+# Ignore virtual environments
+adk_course_env/
